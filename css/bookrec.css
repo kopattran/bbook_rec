@@ -1,0 +1,73 @@
+div {
+  /*border: 2px solid purple;*/
+}
+
+.h1 {
+    font-size: 70px;
+            font-family: 'Itim', cursive; /* ใช้ฟอนต์ Mali */
+            font-weight: 500; /* น้ำหนัก Medium */
+            color: #8B4513 ;
+}
+
+.p {
+    font-size: 30px;
+    font-family: 'Mali', sans-serif; /* ใช้ฟอนต์ Mali */
+    color: #E1000F;
+}
+
+.ppp {
+    font-family: 'Itim', cursive;
+    font-size: 35px;
+    color: #8B4513  ;
+}
+.nav {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+    background-color: linear-gradient(to right, #ff6b6b 0%, #4ecdc4 50%, #1a535c 100%);
+    justify-content: space-around;
+}
+
+.tab-bg
+{
+  background: linear-gradient(to right, 
+  #E1000F 0%, 
+  #E1000F 33.33%, 
+  #ffffff 33.33%, 
+  #ffffff 66.66%, 
+  #000091 66.66%, 
+  #000091 100%);
+  justify-content: space-around;
+}
+
+.book-bg
+{
+  background-color: #FDF5E6;
+}
+
+.indent {
+  text-indent: 30px;  /* ย่อหน้าเข้ามาจากขอบซ้าย 30px ในย่อหน้าแรก */
+}
+
+.font{
+  color: #8B4513 ;
+  font-family: 'Mali', sans-serif;
+  font-size: 35px;
+}
+
+.content-bg{
+  background-color: #F5C6D6;
+}
+
+p {
+    font-family: 'Mali', sans-serif;
+    font-size: 18px;
+}
+
+.pp {
+    font-family: 'Mali', sans-serif;
+    font-size: 18px;
+}
+h5{
+   color: #8B4513 ;
+}
